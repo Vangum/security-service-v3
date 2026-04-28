@@ -1,0 +1,23 @@
+@import 'vuetify/styles';
+@import '@mdi/font/css/materialdesignicons.css';
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700&display=swap');
+
+body,
+.v-application,
+.v-application * {
+  font-family: 'Nunito Sans', sans-serif !important;
+}
+
+.v-btn {
+  font-family: 'Nunito Sans', sans-serif;
+  text-transform: none;
+  letter-spacing: normal;
+  font-weight: 500;
+}
+
+.theme-switching,
+.theme-switching *,
+.theme-switching *::before,
+.theme-switching *::after {
+  transition: none !important;
+}
